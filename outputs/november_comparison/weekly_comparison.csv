@@ -1,0 +1,19 @@
+Week,Start_date,City,Station,Rain_based_schedule,Weekly_rain_in,Max_24hr_in,Missing_hours,Missing_with_lookback,Trace_hours,Trace_uncertain,Status
+Week 1,2026-11-07,Albuquerque,ABQ,True,0.07,0.06,0,0,3,False,Below threshold
+Week 1,2026-11-07,Santa Fe,SAF,False,0.03,0.03,0,0,5,False,Below threshold
+Week 1,2026-11-07,Roswell,ROW,True,0.56,0.31,0,0,5,True,Threshold reached
+Week 1,2026-11-07,Farmington,FMN,True,0.06,0.06,0,0,5,False,Below threshold
+Week 1,2026-11-07,Gallup,GUP,False,0.23,0.25,0,0,1,False,Threshold reached
+Week 1,2026-11-07,Tucumcari,TCC,True,,0.0,105,110,0,False,Uncertain
+Week 2,2026-11-14,Albuquerque,ABQ,True,,0.3,2,2,7,False,Threshold reached
+Week 2,2026-11-14,Santa Fe,SAF,False,0.43,0.25,0,0,3,True,Threshold reached
+Week 2,2026-11-14,Roswell,ROW,True,,0.51,1,1,4,False,Threshold reached
+Week 2,2026-11-14,Farmington,FMN,True,0.23,0.29,0,0,11,True,Threshold reached
+Week 2,2026-11-14,Gallup,GUP,False,0.29,0.41,0,0,8,True,Threshold reached
+Week 2,2026-11-14,Tucumcari,TCC,True,0.06,0.06,0,0,10,False,Below threshold
+Week 3,2026-11-21,Albuquerque,ABQ,True,0.01,0.01,0,0,3,False,Below threshold
+Week 3,2026-11-21,Santa Fe,SAF,False,0.0,0.0,0,0,7,False,Below threshold
+Week 3,2026-11-21,Roswell,ROW,True,0.0,0.0,0,0,0,False,Below threshold
+Week 3,2026-11-21,Farmington,FMN,True,0.02,0.01,0,0,3,False,Below threshold
+Week 3,2026-11-21,Gallup,GUP,False,0.05,0.05,0,0,7,False,Below threshold
+Week 3,2026-11-21,Tucumcari,TCC,True,0.0,0.0,0,0,6,False,Below threshold

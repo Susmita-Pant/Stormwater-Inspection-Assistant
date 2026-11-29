@@ -7,3 +7,5 @@ outputs/*/
 outputs/practice/
 sources/live_cache/
 field_app_sim/outbox/
+!outputs/demo_examples/
+!outputs/november_comparison/
