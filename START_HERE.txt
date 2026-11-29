@@ -1,46 +1,119 @@
-STORMWATER INSPECTION ASSISTANT | FINAL V5
-=========================================
-Team quick-start guide
+STORMWATER INSPECTION ASSISTANT
+==============================
+Quick start for a first-time user | Windows
 
-1. GET THE PROJECT
-------------------
-Clone the team's GitHub repository or download and extract its ZIP.
-Open the project folder containing app.py and requirements.txt.
-If the repository has an outer folder, open stormwater_builder inside it.
-Keep the folder structure intact. Do not copy only the Python files.
+Use this application to identify inspections that are due, record site
+conditions, review corrective actions and prepare an inspection report.
+No programming experience is required. Allow internet access for the
+first-time software downloads.
 
-2. FIRST-TIME SETUP (WINDOWS POWERSHELL)
+1. DOWNLOAD THE APPLICATION
+--------------------------
+1) Open the GitHub repository link shared with you. Sign in and accept
+   the invitation if the repository is private.
+2) Click the green Code button, then Download ZIP.
+3) Open Downloads, right-click the ZIP and choose Extract All.
+4) Open the extracted folder containing app.py and requirements.txt.
+   Keep all files and subfolders together. You do not need GitHub Desktop.
+
+2. INSTALL THE SOFTWARE (FIRST TIME ONLY)
 ---------------------------------------
-Install Python 3.11 (recommended) and Ollama if not already installed.
-Python: https://www.python.org/downloads/
-Ollama: https://ollama.com/download
+Install Python 3.11 if it is not already installed:
+https://www.python.org/downloads/release/python-3119/
+Choose the Windows installer (64-bit) for a typical Windows PC.
+Select Add Python to PATH during setup.
 
-Open PowerShell in the project folder and run these commands individually:
+For AI-assisted recommendations, also install Ollama:
+https://ollama.com/download/windows
+Open Ollama after installation. If you only want to try the application
+without AI, you may skip Ollama and select Fixture replay in the app.
+
+In File Explorer, open the folder containing app.py. Click the address
+bar at the top, type powershell and press Enter. A terminal opens in
+that folder. Copy and run these commands ONE AT A TIME:
 
   py -3.11 --version
   py -3.11 -m venv "$HOME\sw_env"
   $py = "$HOME\sw_env\Scripts\python.exe"
   & $py -m pip install -r requirements.txt
 
-The environment is outside the repository to avoid Windows long-path
-installation errors (WinError 206). If this environment already exists
-and is working, reuse it instead of recreating it. Never commit it to Git.
+The short environment path avoids Windows filename-length problems.
+If you already have a working sw_env, skip creating it again.
 
-Open the Ollama application. Check the installed model:
-
-  ollama list
-
-If llama3.2:3b is missing, download it once (internet required):
+For live AI, download the model once:
 
   ollama pull llama3.2:3b
 
-If Ollama is not running, start the application or run 'ollama serve'
-in a separate terminal. Keep the configured model and local URL unchanged
-for the standard demonstration. Fixture mode is available without Ollama.
+3. OPEN THE APPLICATION
+-----------------------
+From the same PowerShell window, run:
 
-3. VERIFY THE APPLICATION
--------------------------
-From the project folder, run:
+  $py = "$HOME\sw_env\Scripts\python.exe"
+  & $py -m streamlit run app.py
+
+Your browser should open automatically. If it does not, open:
+http://localhost:8501
+
+Keep PowerShell open while using the application. You can minimize it.
+The next time you use the app, just repeat the two launch commands above
+from the project folder. No need to install everything again.
+
+4. FIND YOUR WAY AROUND
+----------------------
+Dashboard         See inspection deadlines and issues needing attention.
+Inspection        Choose a site and record field observations.
+Review & reports  Review findings, confirm actions and download a report.
+System admin      Technical checks, audit logs and management analysis.
+
+The dashboard contains six simulated construction sites: Albuquerque,
+Santa Fe, Roswell, Farmington, Gallup and Tucumcari. Rainfall observations
+are real; site records, field observations and sample SWPPPs are simulated.
+The dashboard covers Nov 16-22, 2026, assessed on Nov 23 (MST). It is a
+historical snapshot, not a live view of today's weather.
+
+5. TRY YOUR FIRST INSPECTION
+---------------------------
+Use the ready-made example before entering your own data.
+
+1) In the sidebar, select Ollama (local model) under Draft with.
+   If Ollama is unavailable, select Fixture replay (no model).
+   Keep live IEM weather retrieval OFF for this historical example.
+2) Open Inspection. Select Albuquerque and the Comanche Road NE / I-25
+   worksite. Choose the sample scenario After a field visit - damaged
+   silt fence, then click Generate practice case.
+3) Read the prefilled observations and click Save field data.
+4) Review the suggested weather station, distance and suitability checks.
+   For this practice exercise only, use a simulated station confirmation
+   (e.g., Practice inspector (synthetic confirmation)) if requested.
+5) Click Run agent. Review & reports opens with the findings, inspection
+   deadlines, SWPPP checklist and recommended repair.
+6) Review the proposed repair. Enter the exact inspector name displayed
+   on the form (normally Practice inspector (synthetic)), check the
+   action-plan confirmation box and click Confirm corrective action.
+   This confirms the plan, not the repair's completion.
+7) Under Human review, enter a reviewer name and choose Hold or Approve
+   draft for simulated field-app transfer, as appropriate. Click Record
+   review. Never approve a case with unresolved blocking issues.
+8) Click Export HTML report, then Download the exported report. Open
+   the downloaded HTML file in your browser. Export again after changes.
+
+This individual sample represents a Nov 18 field visit, separate from the
+Nov 23 dashboard snapshot. It does not change the dashboard records.
+To explore other situations, try the before-storm and no-new-storm
+sample scenarios. Use Enter field data to provide your own information.
+
+6. IMPORTANT TO KNOW
+--------------------
+The software prepares drafts, not certified inspections. A human must
+review uncertain conditions, assess possible discharges and certify the
+actual inspection. The field-app transfer is simulated. The included
+sample SWPPP is not an approved plan for a real construction project.
+Fixture replay does not run a live AI model. Real-world deployment needs
+validated permit rules, approved plans and operational integration.
+
+7. OPTIONAL TECHNICAL CHECKS (TEAM / EVALUATORS)
+---------------------------------------------
+Run these in PowerShell from the project folder, before launching:
 
   $py = "$HOME\sw_env\Scripts\python.exe"
   & $py run_checks.py
@@ -48,92 +121,23 @@ From the project folder, run:
   & $py check_ollama.py
   & $py replay.py outputs/six_demo
 
-Expected for the unmodified Final V5 release:
-  - 98 regression tests, no failures, errors or skipped tests on a fully
-    configured machine.
-  - Health: READY for the offline demo; Ollama ready for live inference.
-  - Ollama check: PASS (exact code word, model identity, timing, tokens).
-  - Replay: audit_chain PASS, input_output_hashes PASS,
-    deterministic_tools_replayed 24, model_regenerated false.
+Expected: 98 regression tests, no failures/errors/skips on a fully
+configured machine; health ready; Ollama PASS if installed and running;
+audit chain and file hashes PASS, 24 deterministic results reproduced.
+Record your own results. Regression tests do not prove real-world accuracy.
+The original release build passed 97 tests with one UI test skipped.
+If an audit reports changed inputs, do not bypass it; see RUNBOOK.md.
 
-These are expected results, not a guarantee. Save your actual test evidence.
-The release build passed 97 tests and skipped one Streamlit smoke test.
-The local live model check is separate from regression testing and does not
-establish model accuracy. Independent evaluation remains required.
+Need help?
+- Python not found: install Python 3.11 and reopen PowerShell.
+- Ollama unavailable: open Ollama, download the model and click Recheck
+  Ollama in the app; or use Fixture replay.
+- Browser not opening: visit http://localhost:8501 manually.
+- Port busy: add --server.port 8502 to the launch command and open
+  http://localhost:8502.
+- To stop the app, press Ctrl+C in PowerShell.
 
-If the audit reports 'Input changed', do not bypass the integrity check.
-Preserve the previous run and regenerate a new run only after confirming
-and documenting the intended changes. See RUNBOOK.md.
-
-4. START THE APPLICATION
-------------------------
-Run from the project folder:
-
-  $py = "$HOME\sw_env\Scripts\python.exe"
-  & $py -m streamlit run app.py
-
-Open http://localhost:8501 if the browser does not open automatically.
-If port 8501 is busy, append --server.port 8502 to the launch command.
-Press Ctrl+C in the terminal to stop the application.
-
-For future sessions, only the two launch commands are needed.
-Do not reinstall dependencies each time. The packaged .bat launchers
-look for an in-project environment; use the PowerShell commands above
-when using the recommended short-path environment.
-
-5. MAIN DEMONSTRATION
----------------------
-Dashboard: historical weekly assessment as of November 23, 2026 (MST),
-using real IEM rainfall for November 16-22 and synthetic site records.
-
-Individual inspection: a separate historical practice case, not a live
-update to the portfolio dashboard.
-
-  a. Select Draft with Ollama (local model); keep live IEM download OFF.
-  b. Open Inspection, select Albuquerque / Comanche Road NE at I-25.
-  c. Select 'After a field visit' (damaged silt fence), generate a practice
-     case and save the field data.
-  d. Review the station checks and map. Confirm station suitability only
-     as a clearly identified simulated confirmation for this exercise.
-  e. Run agent. Review the decision, cited checklist, recommended repair,
-     corrective-action deadlines and any required human review.
-  f. Confirm the action plan using the exact inspector name displayed
-     by the form. Approval of the plan is not repair completion.
-  g. Review the draft, record named human approval, export the HTML report
-     and demonstrate transfer to the simulated field-app outbox.
-  h. Demonstrate a possible-discharge case and the governance refusal test.
-
-The sample field visit is November 18 at 8 AM; assessment is at 10 AM MST.
-If Ollama is unavailable, use Fixture replay and identify it as such.
-See docs/DEMO_SCRIPT.md and docs/V5_USER_GUIDE.md for the full workflow.
-
-6. TEAM HANDOFF
----------------
-Builder: code, tools, orchestration, integration, runbook and diagnostics.
-Domain Lead: validate data/policy.json, engine.py, permit citations,
-             station suitability and the applicable engineering rules.
-Verifier: independently evaluate seeded and adversarial cases, extend
-          tests, report results by category and maintain a failure register.
-Adoption Lead: use economics/ and the paired timing study to validate
-               costs, review time, escalation assumptions and adoption case.
-
-Work in separate Git branches and coordinate changes before merging.
-Keep original source data and sealed audit records intact. The audit uses
-file hashes, so preserve source bytes (including line endings) in Git.
-Do not upload virtual environments, model files, credentials, private
-inspection records, or Python cache folders. Preserve the packaged
-November replay, example reports and September stress-test archive.
-
-7. SCOPE AND EVIDENCE
----------------------
-Real cached rainfall; synthetic sites, field observations and teaching
-SWPPP. The September archive is retained as a stress test. Packaged example
-reports are fixture evidence, not new live model inference. The field-app
-integration is simulated; no live vendor system is connected. Draft
-approval does not certify an inspection. Only the inspector of record can
-perform and certify the inspection. The domain lead must validate permit
-applicability and rules before operational use. Confirm instructor approval
-for revisions after the November 25 code freeze.
-
-Further reading: README.md, RUNBOOK.md, docs/DEMO_SCRIPT.md,
-docs/V5_USER_GUIDE.md and economics/november_replay_evidence.md.
+Further instructions: README.md (user guide), RUNBOOK.md (technical help),
+docs/DEMO_SCRIPT.md (demonstration) and economics/ (business analysis).
+Team members: see the role assignments in README.md. Keep original data
+and audit records intact, and coordinate any code changes before merging.
