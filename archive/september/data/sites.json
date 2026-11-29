@@ -1,0 +1,218 @@
+[
+  {
+    "id": "S01",
+    "name": "Comanche Rd NE bridge at I-25",
+    "lat": 35.1174,
+    "lon": -106.6024,
+    "timezone": "America/Denver",
+    "schedule": "biweekly_rain",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S01",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "ABQ",
+      "name": "ALBUQUERQUE INTL",
+      "lat": 35.0419,
+      "lon": -106.6155,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": ""
+    },
+    "site_kind": "reported_project",
+    "site_note": "Coordinates approximate; official NMDOT source must be attached (sources/featured_sites.json)."
+  },
+  {
+    "id": "S02",
+    "name": "SANTA FE CO. MUNI | simulated works",
+    "lat": 35.6171,
+    "lon": -106.0894,
+    "timezone": "America/Denver",
+    "schedule": "weekly",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S02",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "SAF",
+      "name": "SANTA FE CO. MUNI",
+      "lat": 35.6171,
+      "lon": -106.0894,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)"
+    },
+    "site_kind": "simulated",
+    "site_note": "Simulated works placed at the airport station coordinates."
+  },
+  {
+    "id": "S03",
+    "name": "ROSWELL/INDUSTRIAL | simulated works",
+    "lat": 33.3,
+    "lon": -104.53,
+    "timezone": "America/Denver",
+    "schedule": "biweekly_rain",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S03",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "ROW",
+      "name": "ROSWELL/INDUSTRIAL",
+      "lat": 33.3,
+      "lon": -104.53,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)"
+    },
+    "site_kind": "simulated",
+    "site_note": "Simulated works placed at the airport station coordinates."
+  },
+  {
+    "id": "S04",
+    "name": "FARMINGTON REGIONAL | simulated works",
+    "lat": 36.7436,
+    "lon": -108.2292,
+    "timezone": "America/Denver",
+    "schedule": "biweekly_rain",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S04",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "FMN",
+      "name": "FARMINGTON REGIONAL",
+      "lat": 36.7436,
+      "lon": -108.2292,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)"
+    },
+    "site_kind": "simulated",
+    "site_note": "Simulated works placed at the airport station coordinates."
+  },
+  {
+    "id": "S05",
+    "name": "GALLUP MUNI/CLARKE | simulated works",
+    "lat": 35.5111,
+    "lon": -108.7893,
+    "timezone": "America/Denver",
+    "schedule": "weekly",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S05",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "GUP",
+      "name": "GALLUP MUNI/CLARKE",
+      "lat": 35.5111,
+      "lon": -108.7893,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)"
+    },
+    "site_kind": "simulated",
+    "site_note": "Simulated works placed at the airport station coordinates."
+  },
+  {
+    "id": "S06",
+    "name": "TUCUMCARI MUNICIPAL | simulated works",
+    "lat": 35.1828,
+    "lon": -103.6032,
+    "timezone": "America/Denver",
+    "schedule": "biweekly_rain",
+    "baseline_inspection": "2026-09-18T16:00:00+00:00",
+    "swppp_version": "teaching-v1",
+    "inspector": "Fictional inspector S06",
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "workdays": [
+      0,
+      1,
+      2,
+      3,
+      4
+    ],
+    "open": "07:00",
+    "close": "17:00",
+    "holidays": [],
+    "station": {
+      "id": "TCC",
+      "name": "TUCUMCARI MUNICIPAL",
+      "lat": 35.1828,
+      "lon": -103.6032,
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)"
+    },
+    "site_kind": "simulated",
+    "site_note": "Simulated works placed at the airport station coordinates."
+  }
+]

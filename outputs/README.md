@@ -1,0 +1,1 @@
+Final V5 six_demo is a freshly regenerated November fixture batch. demo_examples contains two new fixture cases (confirmed sample repair plan and draft transfer; possible discharge escalated). Neither is live inference evidence. Legacy attention_scenarios.csv and archive/september are historical evidence. Re-run local checks before the demonstration.

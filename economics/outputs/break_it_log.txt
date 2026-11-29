@@ -1,0 +1,18 @@
+Inputs from roi_inputs.json. Changing one assumed input in memory:
+  oversight_minutes_per_escalation: 12.4 (V5 scenario: additional escalation review beyond routine review; assumed, avoid double counting in paired pilot)  ->  3.0
+
+before                       local NPV   $-41,740   cloud NPV   $-29,245   verdict: manual
+after                        local NPV    $20,050   cloud NPV    $32,545   verdict: cloud
+
+RESULT: the verdict flipped from manual to cloud. No measured number changed.
+        One assumed input moved from 12.4 to 3.0, a scenario that must be validated by timed trials rather than
+        assumed to be achievable, and the recommendation reversed.
+
+The model's narrative for the AFTER case:
+  Verdict: cloud. Three-year NPV of local $20,050, cloud $32,545. Payback of the cloud option: 6.714176335473232 months. The two inputs the answer depends on most: manual_minutes_per_query (assumed) and queries_per_month (assumed).
+
+The offline narrative is deterministic; live mode uses one model call. The narrative is the last thing to trust in this file;
+the provenance column is the first.
+
+Write three sentences: which input you moved and by how much, what the verdict did, and what
+you would measure before signing the recommendation.

@@ -1,0 +1,30 @@
+{
+  "_how_to_verify": "Before the demo: open the official NMDOT project page for the Comanche Road NE bridge at I-25, then fill in project_source.url, project_source.title, project_source.checked_on (YYYY-MM-DD) and project_source.checked_by. Check the map point on an online map and fill in coordinates.verified_by and coordinates.method. The app labels this site a real construction project only when url and checked_on are filled in, and labels the coordinates approximate until verified_by is filled in. Nothing else needs to change.",
+  "sites": [
+    {
+      "id": "ABQ-COMANCHE-I25",
+      "location_key": "ABQ",
+      "name": "Comanche Rd NE bridge at I-25",
+      "description": "Bridge where Comanche Road NE crosses Interstate 25 in north-central Albuquerque, NM.",
+      "coordinates": {
+        "lat": 35.1174,
+        "lon": -106.6024,
+        "status": "approximate",
+        "note": "Placed at the Comanche Rd NE / I-25 crossing from general map knowledge, not surveyed or taken from the project plans. Treat as accurate to a few hundred meters until checked.",
+        "verified_by": null,
+        "method": null
+      },
+      "project_source": {
+        "publisher": "New Mexico Department of Transportation (NMDOT)",
+        "title": null,
+        "url": null,
+        "project_number": null,
+        "checked_on": null,
+        "checked_by": null,
+        "note": "Not attached: the build environment could not reach dot.nm.gov. Add the official NMDOT project page before presenting this as a real construction project."
+      },
+      "controls": ["silt_fence", "inlet_protection", "stabilized_exit"],
+      "controls_note": "Control list is the project's synthetic teaching SWPPP, not the actual NMDOT SWPPP for this job."
+    }
+  ]
+}

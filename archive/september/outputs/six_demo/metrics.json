@@ -1,0 +1,21 @@
+{
+  "successful_model_calls": [],
+  "model_calls": [],
+  "mode": "fixture",
+  "runtime_seconds": 0.02638965299956908,
+  "site_count": 6,
+  "energy_kwh": null,
+  "operator_minutes_saved": null,
+  "live_model_validated": false,
+  "estimated_energy_kwh": 4.7647984582555284e-07,
+  "rated_power_w": 65,
+  "energy_provenance": "rated charger power x measured runtime; not metered",
+  "estimated_electricity_usd": 6.194237995732188e-08,
+  "electricity_price_assumed_usd_per_kwh": 0.13,
+  "attention_rates": {
+    "engineering_review": 1.0,
+    "technical_review": 0.0,
+    "routine_action": 0.0
+  },
+  "inference_mode": "fixture"
+}

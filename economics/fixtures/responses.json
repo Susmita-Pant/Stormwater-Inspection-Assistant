@@ -1,0 +1,5 @@
+{
+  "ready": "READY",
+  "narrative": "The recommended option is the cloud API, with a three-year NPV of $63,172 against $49,694 for the local workstation and a payback of 3.8 months. The case depends most on manual_minutes_per_query, which is an owned number from a timesheet sample, and on queries_per_month, which was measured from three months of logs. Both dominant inputs have a source, so the recommendation is only as good as the assumed cloud error rate that separates the two agent options.",
+  "narrative_after": "The recommended option is the local workstation, with a three-year NPV of $49,694 against $39,922 for the cloud API and a payback of 6.6 months. The case depends most on manual_minutes_per_query, which is owned, and on queries_per_month, which was measured. Because the only change was an assumed cloud error rate, that rate should be measured on real queries before anyone signs."
+}

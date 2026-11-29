@@ -1,0 +1,2 @@
+# Version 5 changes
+See `V5_USER_GUIDE.md` for the authoritative implementation and limitations. This release adds four-page navigation, a four-level attention queue, a shorter bounded Ollama workflow, deterministic source checklist and summary, expanded rainfall history, a new timing evidence form, and revised economics. It retains policy safeguards and original evaluation coverage, adjusts fake-server call-count expectations to the new workflow, and adds 10 V5 regression tests. No actual model or UI smoke test was possible in the build environment.

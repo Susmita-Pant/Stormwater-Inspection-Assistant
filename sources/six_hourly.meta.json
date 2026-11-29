@@ -1,0 +1,19 @@
+{
+  "file": "sources/six_hourly.csv",
+  "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/hourlyprecip.py?network=NM_ASOS&station=ABQ,SAF,ROW,FMN,GUP,TCC&sts=2026-09-24T00:00:00Z&ets=2026-10-03T00:00:00Z&tz=UTC&lalo=1",
+  "provider": "Iowa Environmental Mesonet (IEM), NM_ASOS network, processed hourly precipitation",
+  "stations": [
+    "ABQ",
+    "SAF",
+    "ROW",
+    "FMN",
+    "GUP",
+    "TCC"
+  ],
+  "observations_utc": "2026-09-24 00:00 to 2026-10-02 23:00 (hour-start labels); ROW ends 2026-10-01 13:00",
+  "retrieved": "Exact download time was not logged. File date in the project archive: 2026-11-27.",
+  "station_list_retrieved": "Exact download time was not logged. sources/NM_ASOS.geojson file date in the project archive: 2026-11-27.",
+  "sha256": "e8037b657bb942a8d3a5119b085aebe8df78ef86178dc06a2e13a6efd239cf15",
+  "hour_convention": "IEM 'valid' = start of the hour in which precipitation fell; converted to start/end UTC by make_data.py",
+  "trace_convention": "IEM 0.0001 = trace; stored as 0 with quality 'trace'"
+}

@@ -1,0 +1,42 @@
+{
+  "format": "simulated-field-app-export/1",
+  "simulated": true,
+  "site_id": "ABQ-COMANCHE-I25",
+  "site_name": "Comanche Rd NE bridge at I-25",
+  "exported_utc": "2026-11-29T07:57:16+00:00",
+  "record_source": "Synthetic field record (practice preset)",
+  "inspections": [
+    {
+      "site_id": "ABQ-COMANCHE-I25",
+      "status": "COMPLETED",
+      "completed_at": "2026-11-16T17:00:00+00:00",
+      "inspector": "Practice inspector (synthetic)",
+      "source": "Synthetic field record (practice preset)"
+    }
+  ],
+  "field_findings": [
+    {
+      "id": "F01",
+      "site_id": "ABQ-COMANCHE-I25",
+      "discovered_at": "2026-11-18T15:00:00+00:00",
+      "kind": "major_corrective",
+      "domain_confirmed": true,
+      "possible_discharge": false,
+      "note": "Silt fence along the north perimeter is undercut and leaning after the storm; sediment is about half the fence height.",
+      "source": "Synthetic field record (practice preset)"
+    }
+  ],
+  "current_visit": {
+    "inspector": "Practice inspector (synthetic)",
+    "start_local": "2026-11-18T08:00",
+    "end_local": "2026-11-18T08:50",
+    "note": "Silt fence along the north perimeter is undercut and leaning after the storm; sediment is about half the fence height.",
+    "controls": {
+      "silt_fence": "failed",
+      "inlet_protection": "working",
+      "stabilized_exit": "working"
+    },
+    "possible_discharge": "no",
+    "status": "NOT_COMPLETED"
+  }
+}

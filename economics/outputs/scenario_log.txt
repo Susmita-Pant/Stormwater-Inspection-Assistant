@@ -1,0 +1,19 @@
+
+Three-year case, inputs from roi_inputs.json
+option        setup    yr1 total  3yr savings     ROI   payback          NPV
+manual           $0      $40,320           $0     n/a         -           $0
+local       $11,400      $51,280     $-34,770   -405%     never     $-41,740
+cloud        $7,600      $48,169     $-24,802   -426%     never     $-29,245
+
+VERDICT: manual
+
+Sensitivity (NPV of local, each input +/-25%), top five:
+  oversight_minutes_per_escalation   assumed   swing    $40,755
+  manual_minutes_per_query           assumed   swing    $39,441
+  oversight_catch_rate               assumed   swing    $26,903
+  escalation_rate                    assumed   swing    $20,378
+  loaded_labor_rate                  assumed   swing    $20,218
+Dominant: oversight_minutes_per_escalation and manual_minutes_per_query
+
+Wrote /tmp/v5/stormwater_builder/economics/outputs/roi_summary.md and /tmp/v5/stormwater_builder/economics/outputs/roi_model.csv
+Wrote /tmp/v5/stormwater_builder/economics/outputs/roi_model.xlsx (Model sheet is formulas, not pasted values)

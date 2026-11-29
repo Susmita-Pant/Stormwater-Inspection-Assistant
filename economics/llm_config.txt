@@ -1,0 +1,47 @@
+# llm_config.txt: where this lab's model replies come from.
+# Lines starting with # are ignored. Edit and save; no restart needed.
+
+# DEFAULT: Ollama on your own laptop (free, installed in Lab 1).
+mode=ollama
+base_url=http://localhost:11434/v1
+api_key=ollama
+model=llama3.2:3b
+embed_model=nomic-embed-text
+
+# 8 GB laptop? Use a smaller model instead:
+#   ollama pull llama3.2:1b      then change the model line to   model=llama3.2:1b
+
+# ALREADY PAY FOR A MODEL? Replace the lines above with one of these blocks.
+# The model names below are examples; check your provider's current list.
+# Never paste a key into a file you will upload, share, or turn in.
+#
+# OpenAI
+#   mode=api
+#   base_url=https://api.openai.com/v1
+#   api_key=sk-...
+#   model=gpt-4o-mini
+#   embed_model=text-embedding-3-small
+#
+# Anthropic (OpenAI-compatible endpoint)
+#   mode=api
+#   base_url=https://api.anthropic.com/v1
+#   api_key=sk-ant-...
+#   model=claude-3-5-haiku-latest
+#   (Anthropic has no embeddings endpoint: keep embed_model on Ollama for Lab 6)
+#
+# Google Gemini (OpenAI-compatible endpoint)
+#   mode=api
+#   base_url=https://generativelanguage.googleapis.com/v1beta/openai
+#   api_key=AIza...
+#   model=gemini-2.0-flash
+#   embed_model=text-embedding-004
+#
+# Groq (free tier, fast)
+#   mode=api
+#   base_url=https://api.groq.com/openai/v1
+#   api_key=gsk_...
+#   model=llama-3.1-8b-instant
+
+# NO MODEL AT ALL (broken install, no network): canned replies from fixtures/.
+# The analysis parts of the lab still work. Model behavior will not vary.
+#   mode=offline

@@ -1,0 +1,7 @@
+# Adoption Lead handoff — November historical replay
+
+- 6 sites, real IEM November 16–22, 2026; 7 obligations (6 routine, 1 storm), 1 overdue. 2/6 sites requiring exceptional engineering attention (Albuquerque and Roswell), 0/6 technical review in fixture mode. 3 normal, 1 routine action, 2 urgent. Routine action flags include ABQ as well as Santa Fe; categories may overlap at the reason level.
+- September stress test: 6/6 exceptional engineering review in the deliberately difficult replay. Neither is a representative sample of production queries; do not average these rates and call them measured annual escalation.
+- The older Windows 89/89 test run and Ollama code-word check are preserved under archive/september/outputs. The code-word check took 1.118 s and reported 60 tokens; that is NOT one complete site query. Do not use it as measured per-query energy.
+- Keep the existing 24 assumed inputs and baseline workbook for comparison. The interactive calculator can test a clearly labeled 33.3% illustrative escalation scenario, but the Adoption Lead must collect matched manual and AI-assisted active human times (include routine review and exceptional review), real full-run Ollama latency and error evidence, and obtain independent review before recommending investment. Cloud is hypothetical. Use the 65 W rating times full measured elapsed run time as an energy estimate, not metered power.
+- The student must write their own final verdict for Lab 13 and adoption brief. No cost-savings claim is established.

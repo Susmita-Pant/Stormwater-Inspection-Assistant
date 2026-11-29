@@ -1,0 +1,141 @@
+{
+  "_note": "SYNTHETIC. Copy to roi_inputs.json and replace with your own numbers. Keep the provenance honest.",
+  "queries_per_month": {
+    "value": 140,
+    "unit": "queries/month",
+    "provenance": "measured",
+    "source": "sample_metrics.json summary"
+  },
+  "tool_error_rate": {
+    "value": 0.036,
+    "unit": "fraction of queries",
+    "provenance": "measured",
+    "source": "sample_metrics.json summary"
+  },
+  "escalation_rate": {
+    "value": 0.169,
+    "unit": "fraction of queries",
+    "provenance": "measured",
+    "source": "sample_metrics.json summary"
+  },
+  "oversight_minutes_per_escalation": {
+    "value": 12.4,
+    "unit": "minutes",
+    "provenance": "measured",
+    "source": "sample_metrics.json summary"
+  },
+  "energy_kwh_per_query": {
+    "value": 0.00018,
+    "unit": "kWh/query",
+    "provenance": "measured",
+    "source": "Lab 11 estimate: 65 W x median latency"
+  },
+  "loaded_labor_rate": {
+    "value": 95.0,
+    "unit": "USD/hour",
+    "provenance": "owned",
+    "source": "firm billing rate sheet, engineer II, loaded"
+  },
+  "manual_minutes_per_query": {
+    "value": 12.0,
+    "unit": "minutes",
+    "provenance": "owned",
+    "source": "timesheet sample, 40 lookups, Aug 2026"
+  },
+  "consequence_per_error": {
+    "value": 600.0,
+    "unit": "USD/error",
+    "provenance": "owned",
+    "source": "average rework cost on the last 12 permit corrections"
+  },
+  "spot_check_minutes": {
+    "value": 5.0,
+    "unit": "minutes",
+    "provenance": "owned",
+    "source": "timesheet sample"
+  },
+  "workstation_cost": {
+    "value": 3200.0,
+    "unit": "USD",
+    "provenance": "owned",
+    "source": "IT quote, 32 GB workstation"
+  },
+  "electricity_price": {
+    "value": 0.13,
+    "unit": "USD/kWh",
+    "provenance": "owned",
+    "source": "utility bill, Sep 2026"
+  },
+  "build_hours_local": {
+    "value": 120.0,
+    "unit": "hours",
+    "provenance": "owned",
+    "source": "Sprint 1 to 3 timesheets"
+  },
+  "build_hours_cloud": {
+    "value": 80.0,
+    "unit": "hours",
+    "provenance": "owned",
+    "source": "Sprint 1 to 3 timesheets, less the deployment sprint"
+  },
+  "discount_rate": {
+    "value": 0.07,
+    "unit": "fraction/year",
+    "provenance": "owned",
+    "source": "firm capital planning rate"
+  },
+  "manual_error_rate": {
+    "value": 0.015,
+    "unit": "fraction of queries",
+    "provenance": "assumed",
+    "source": "nobody has counted manual lookup errors"
+  },
+  "cloud_error_rate": {
+    "value": 0.02,
+    "unit": "fraction of queries",
+    "provenance": "assumed",
+    "source": "vendor claim; never measured on our queries"
+  },
+  "oversight_catch_rate": {
+    "value": 0.6,
+    "unit": "fraction of errors caught",
+    "provenance": "assumed",
+    "source": "guess from the Lab 10 review sessions"
+  },
+  "spot_check_rate": {
+    "value": 0.1,
+    "unit": "fraction of queries",
+    "provenance": "assumed",
+    "source": "proposed QA policy, not yet in force"
+  },
+  "cloud_cost_per_query": {
+    "value": 0.045,
+    "unit": "USD/query",
+    "provenance": "assumed",
+    "source": "token estimate x list price, no invoice yet"
+  },
+  "cloud_data_review_minutes": {
+    "value": 1.5,
+    "unit": "minutes/query",
+    "provenance": "assumed",
+    "source": "time to confirm nothing confidential leaves; never timed"
+  },
+  "maintenance_hours_per_year": {
+    "value": 40.0,
+    "unit": "hours/year",
+    "provenance": "assumed",
+    "source": "guess"
+  },
+  "query_growth_per_year": {
+    "value": 0.1,
+    "unit": "fraction/year",
+    "provenance": "assumed",
+    "source": "guess"
+  },
+  "years": {
+    "value": 3,
+    "unit": "years",
+    "provenance": "owned",
+    "source": "planning horizon set by the group lead"
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "suite": "builder regression",
+  "tests": 89,
+  "failures": 0,
+  "errors": 0,
+  "skipped": 0,
+  "skipped_reasons": [],
+  "by_suite": {
+    "test_attention_v5": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_builder": {
+      "passed": 35,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_corrective_v4": {
+      "passed": 10,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_inspector_app": {
+      "passed": 29,
+      "failed": 0,
+      "skipped": 0
+    },
+    "test_policy": {
+      "passed": 5,
+      "failed": 0,
+      "skipped": 0
+    }
+  },
+  "runtime_seconds": 27.545309200068004,
+  "live_model_tested": false,
+  "independent_verification": false
+}

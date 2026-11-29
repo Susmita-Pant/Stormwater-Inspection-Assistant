@@ -1,0 +1,74 @@
+{
+  "schema": "practice-case/1",
+  "record_kind": "practice",
+  "case_id": "ABQ-issue_needs_review-f8500cf9",
+  "location_key": "ABQ",
+  "site": {
+    "id": "ABQ-COMANCHE-I25",
+    "name": "Comanche Rd NE bridge at I-25",
+    "description": "Bridge where Comanche Road NE crosses Interstate 25 in north-central Albuquerque, NM.",
+    "lat": 35.1174,
+    "lon": -106.6024,
+    "kind": "reported_project",
+    "label": "Construction location named by the team. Official source not yet attached",
+    "coord_status": "approximate",
+    "coord_note": "Placed at the Comanche Rd NE / I-25 crossing from general map knowledge, not surveyed or taken from the project plans. Treat as accurate to a few hundred meters until checked.",
+    "coord_verified_by": null,
+    "source": {
+      "publisher": "New Mexico Department of Transportation (NMDOT)",
+      "title": null,
+      "url": null,
+      "project_number": null,
+      "checked_on": null,
+      "checked_by": null,
+      "note": "Not attached: the build environment could not reach dot.nm.gov. Add the official NMDOT project page before presenting this as a real construction project."
+    },
+    "controls": [
+      "silt_fence",
+      "inlet_protection",
+      "stabilized_exit"
+    ],
+    "controls_note": "Control list is the project's synthetic teaching SWPPP, not the actual NMDOT SWPPP for this job."
+  },
+  "timezone": "America/Denver",
+  "window": {
+    "start_utc": "2026-09-27T16:00:00+00:00",
+    "as_of_utc": "2026-09-29T16:00:00+00:00",
+    "basis": "Storm in the cached record: a 24 h total reached 0.25 in at 2026-09-29T10:00:00+00:00; evaluated 6 h later."
+  },
+  "preset": {
+    "key": "issue_needs_review",
+    "title": "Inspector recorded a simulated issue; draft needs human review",
+    "seed": "issue_needs_review:ABQ:v1"
+  },
+  "weather": {
+    "prefer_live": false,
+    "synthetic": null
+  },
+  "station": {
+    "selected": "ABQ",
+    "confirmations": {}
+  },
+  "field": {
+    "source": "synthetic",
+    "inspector_of_record": "Practice inspector (synthetic)",
+    "inspection_start_local": "2026-09-29T08:00",
+    "inspection_end_local": "2026-09-29T08:50",
+    "schedule": "biweekly_rain",
+    "history": {
+      "last_completed_local": "2026-09-24T10:00",
+      "completed_by": "Practice inspector (synthetic)",
+      "source": "synthetic"
+    },
+    "observation_note": "Silt fence along the north perimeter is undercut and leaning after the storm; sediment is about half the fence height.",
+    "controls": {
+      "silt_fence": "failed",
+      "inlet_protection": "working",
+      "stabilized_exit": "working"
+    },
+    "possible_discharge": "no",
+    "deficiency_kind": "major_corrective",
+    "classification_confirmed": true
+  },
+  "saved_utc": "2026-11-28T20:56:46+00:00"
+}

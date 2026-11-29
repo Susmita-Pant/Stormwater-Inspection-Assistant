@@ -1,0 +1,42 @@
+STORMWATER INSPECTION ASSISTANT | FINAL V5
+========================================
+Keep your working November folder (including your .venv and your own runs).
+Extract this ZIP to a NEW folder. Do not overwrite a sealed audit or run.
+Open PowerShell in the extracted stormwater_builder folder (dir shows app.py).
+
+Recommended: reuse the already installed Python environment on your computer.
+In PowerShell, run these commands (edit the path if your folder is elsewhere):
+  $py = 'C:\Users\susmitap\Desktop\Six_Site_Builder_v5_November\Six_Site_Builder_v5_November\stormwater_builder\.venv\Scripts\python.exe'
+  & $py run_checks.py
+  & $py health.py
+  & $py check_ollama.py
+  & $py replay.py outputs/six_demo
+  & $py -m streamlit run app.py
+If the old environment cannot be found, create one in this new folder:
+  py -m venv .venv
+  .\.venv\Scripts\python.exe -m pip install -r requirements.txt
+  $py = '.\.venv\Scripts\python.exe'
+Then run the five checks/launch commands above. No need to reinstall Ollama.
+
+Expect 98 regression tests on the installed laptop; the build environment
+passed 97 and skipped the Streamlit smoke test. No live Ollama server was
+available to the packager. Confirm both on your machine. The six-site audit
+is already regenerated for the final source and verifies 24 tool results.
+
+MAIN DEMO: Dashboard (assessment Nov 23) > Inspection > Albuquerque >
+After a field visit — damaged silt fence > Generate practice case > Save
+field data > confirm station for the simulated exercise only > Run agent.
+Select Ollama and keep live weather retrieval OFF. The sample visit is
+Nov 18 at 8 AM; assessment is 10 AM. It is separate from the portfolio snapshot.
+Review and confirm repair plan using Practice inspector (synthetic), record
+named human approval, export the report, and show the simulated outbox.
+Then demonstrate a possible discharge case and the governance refusal.
+See docs/DEMO_SCRIPT.md for more details.
+
+Original September stress test is archived. Original November ZIP and your
+own laptop runs are separate; keep them for evidence. Fresh example exports
+are fixture runs, not new live inference. Historical weather and sample field
+records remain labeled. No vendor app is connected or field certification made.
+The domain lead must verify applicable permit rules; the verifier owns
+independent evaluation and the adoption lead owns measured economic inputs.
+Confirm instructor permission for changes after the November 25 code freeze.

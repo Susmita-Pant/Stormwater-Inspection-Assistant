@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+outputs/*/
+!outputs/six_demo/
+!outputs/example_albuquerque/
+outputs/practice/
+sources/live_cache/
+field_app_sim/outbox/

@@ -1,0 +1,45 @@
+{
+  "checked_unix": 1795974347.3141103,
+  "config": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "timeout_seconds": "120",
+    "keep_alive": "30m"
+  },
+  "health": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "reachable": true,
+    "version": "0.40.19",
+    "model_present": true,
+    "models": [
+      "llama3.2:3b"
+    ],
+    "error": null,
+    "checked_at": "2026-11-29T17:45:47Z"
+  },
+  "code_word": "CHECK-959518D8",
+  "reply": {
+    "code": "CHECK-959518D8"
+  },
+  "call": {
+    "purpose": "check",
+    "model": "llama3.2:3b",
+    "ok": true,
+    "seconds": 1.192,
+    "server_model": "llama3.2:3b",
+    "total_duration_ns": 1168632300,
+    "load_duration_ns": 5107700,
+    "prompt_eval_count": 50,
+    "eval_count": 12,
+    "tokens": 62,
+    "raw_response": "{\"code\": \"CHECK-959518D8\"}"
+  },
+  "checks": {
+    "code word returned": true,
+    "server named a model": true,
+    "Ollama timing present (total_duration_ns > 0)": true,
+    "Ollama token count present (eval_count > 0)": true
+  },
+  "result": "PASS"
+}

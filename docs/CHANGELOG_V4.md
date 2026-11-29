@@ -1,0 +1,19 @@
+# Version 4 — corrective action assistance
+
+V4 preserves all five existing tools, historical replay, weather screens, deadline rules, summary validation and the prohibition on inspection completion. Policy version is 2.2. The interactive practice run adds a bounded recommendation stage after the five tools. No actual construction project SWPPP or vendor app was provided.
+
+## How the recommendation works
+- `corrective_assist.py` contains a small explicitly synthetic teaching corrective-action supplement for three controls (silt fence, inlet protection, stabilized exit). It attaches option IDs to the exact retrieved site/version/control clause. This is not the EPA's prescribed repair text and not an approved project plan. The domain lead must replace/approve it before real deployment.
+- With one clearly identified affected control and an explicit no-discharge assessment, the agent gives Ollama the field observation and eligible options. Ollama returns only one option ID or NONE; it cannot supply text, a deadline, status or an approval. Python copies the exact selected repair text and citation. The fixture uses a repeatable keyword match, labeled fixture, not AI.
+- Possible or unassessed discharge, missing classification, conflicting notes caught by the conservative phrase screen, missing sources, multi-control ambiguity, no suitable action, and invalid AI responses remain review cases. The phrase screen is not exhaustive: the human must assess discharge. The system does not delay any immediate response while a person reviews a draft.
+- The inspector must confirm the action plan, using their recorded name and explicit confirmation in the UI. They may edit the suggestion and enter evidence notes/photo references. Edited text is marked human-authored; the source citation supports the original suggestion only. `action_review.py` records a hash-chained receipt bound to the sealed report. Changing actions after transfer requires a new run. Name matching in this prototype is not authentication.
+- Draft transfer requires confirmation for each proposed action. An escalated draft may still be transferred after a separate human approval, with its warnings intact, to facilitate review; it is never a certified report. No automated repair or inspection completion exists. Open/overdue tracking uses the historical replay clock and is not actual repair status.
+- The HTML and simulated field-app export include suggestions, exact citations, confirmations and escalation flags. A historical six-site escalation queue appears above the interactive case.
+
+## Scope and limits
+The batch replay remains the deterministic due-list and escalation overview; AI corrective matching is in the individual practice-case path. One affected control per practice field record; multiple controls require separate cases/classifications. Photos are referenced in evidence notes, not uploaded/stored; repair completion tracking and real notifications are future work. The existing baseline permit implementation is not a comprehensive permit compliance review. No changes to EPA deadline formulas were made. Real Ollama and Streamlit must be checked on the presentation laptop; fake-server tests only validate the transport and response contract.
+
+## Demo
+1. In Albuquerque select `Inspector recorded a simulated issue; draft needs human review`, save field data, run. See the proposal, citation, deadline and active warnings. The practice inspector name is shown in the form.
+2. Edit or accept the recommendation, enter the recorded inspector name, tick confirmation, and click Confirm corrective action. Export HTML. No inspection completion or repair completion is implied.
+3. Edit field data to Possible discharge = Yes (or Not recorded), save and rerun. The suggestion is withheld and ESCALATE remains. Use the governance refusal button to demonstrate that the agent cannot close an inspection.

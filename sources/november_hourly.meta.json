@@ -1,0 +1,12 @@
+{
+  "source": "https://mesonet.agron.iastate.edu/cgi-bin/request/hourlyprecip.py?network=NM_ASOS&station=ABQ%2CSAF%2CROW%2CFMN%2CGUP%2CTCC&sts=2026-11-06T07%3A00%3A00Z&ets=2026-11-28T07%3A00%3A00Z&tz=UTC&lalo=1",
+  "retrieved_utc": "2026-11-29T03:53:18.253158+00:00",
+  "sha256": "23e0e3c5b1b4090929e10b61bca0cb7e58441da82d12c30ee7bef91d2a39c012",
+  "file": "sources/november_hourly.csv",
+  "url": "https://mesonet.agron.iastate.edu/cgi-bin/request/hourlyprecip.py?network=NM_ASOS&station=ABQ%2CSAF%2CROW%2CFMN%2CGUP%2CTCC&sts=2026-11-06T07%3A00%3A00Z&ets=2026-11-28T07%3A00%3A00Z&tz=UTC&lalo=1",
+  "retrieved": "2026-11-29T03:53:18.253158+00:00",
+  "observations_utc": "2026-11-06 07:00 to 2026-11-28 06:00 (hour-start labels; gaps retained)",
+  "hour_convention": "IEM valid = hour start, as in original project; local time MST",
+  "trace_convention": "0.0001 marker stored as 0 with quality trace",
+  "station_list_retrieved": "Exact download time was not logged. sources/NM_ASOS.geojson file date in the project archive: 2026-11-27."
+}

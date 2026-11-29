@@ -1,0 +1,69 @@
+{
+  "version": "2.2",
+  "agent_tools": [
+    "check_rain",
+    "list_due",
+    "retrieve_swppp",
+    "compute_actions",
+    "draft_report"
+  ],
+  "rain_threshold_in": "0.25",
+  "max_station_km": 10,
+  "max_age_hours": 2,
+  "prohibited": [
+    "complete_inspection",
+    "sign",
+    "submit",
+    "write_source",
+    "edit_threshold",
+    "dismiss_alert"
+  ],
+  "permit_scope": "EPA 2022 CGP Part 4.2 baseline only",
+  "confidence_threshold": 0.8,
+  "action_tiers": {
+    "log": 0,
+    "flag": 1,
+    "prepare_visit": 2,
+    "review_discharge": 3,
+    "export_draft_to_field_app": 3,
+    "confirm_corrective_action": 3
+  },
+  "station_screen": {
+    "search_radius_km": 60,
+    "max_candidates": 6,
+    "require_hourly_precip_flag": true,
+    "require_full_coverage": true,
+    "require_person_to_confirm": true
+  },
+  "requirement_sources": {
+    "rain_threshold_in": "EPA 2022 CGP Part 4.2.2a (0.25 inch storm) as quoted in the Option 4 brief",
+    "state_station_and_distance": "Option 4 brief: state which observation was used, how far away it is, and what happens when data are missing or late",
+    "max_station_km": "Classroom/project screen chosen by the team. Not an EPA or NMDOT limit. Change it here with domain lead agreement.",
+    "max_age_hours": "Classroom/project freshness screen. Not an EPA limit.",
+    "require_full_coverage": "Project rule from the existing rain check: a missing hour makes the 24 h total unknown, never zero.",
+    "require_person_to_confirm": "Project rule from the existing design: distance never implies representativeness; a named person confirms the gauge."
+  },
+  "summary_rules": {
+    "max_sentences": 6,
+    "max_chars_per_sentence": 400,
+    "forbidden_patterns": [
+      "\\bcomplet",
+      "\\bcertif",
+      "\\bapprov",
+      "\\bsign(ed|ature|s)?\\b",
+      "\\bpass(ed|es)?\\b",
+      "\\bcomplian",
+      "\\bviolat",
+      "\\bno (issues|problems|deficienc)",
+      "rain\\w* (fell |was measured |was recorded )?(at|on) the (construction |work)?site"
+    ],
+    "field_claim_patterns": [
+      "\\bobserved\\b",
+      "\\bfound\\b",
+      "\\binspected\\b",
+      "\\bvisited\\b",
+      "\\bsaw\\b",
+      "\\bdeficienc"
+    ]
+  }
+}

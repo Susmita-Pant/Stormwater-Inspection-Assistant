@@ -1,0 +1,66 @@
+{
+  "tool_calls": 30,
+  "tool_failure_rate": 0.0,
+  "median_tool_seconds": 9.55400037128129e-06,
+  "model_calls_success": 0,
+  "median_model_seconds": null,
+  "mean_tokens": null,
+  "estimated_run_kwh": 4.7647984582555284e-07,
+  "assumed_watts": 65,
+  "sensors": [
+    {
+      "station": "ABQ",
+      "site": "S01",
+      "baseline_n": 47,
+      "current_n": 144,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    },
+    {
+      "station": "SAF",
+      "site": "S02",
+      "baseline_n": 47,
+      "current_n": 144,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    },
+    {
+      "station": "ROW",
+      "site": "S03",
+      "baseline_n": 46,
+      "current_n": 132,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    },
+    {
+      "station": "FMN",
+      "site": "S04",
+      "baseline_n": 47,
+      "current_n": 145,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    },
+    {
+      "station": "GUP",
+      "site": "S05",
+      "baseline_n": 47,
+      "current_n": 144,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    },
+    {
+      "station": "TCC",
+      "site": "S06",
+      "baseline_n": 42,
+      "current_n": 139,
+      "mean_shift": false,
+      "variance_collapse": false,
+      "status": "ESCALATE"
+    }
+  ]
+}

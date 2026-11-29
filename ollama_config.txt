@@ -1,0 +1,10 @@
+# ollama_config.txt: where this project's language-model calls go.
+# Lines starting with # are ignored. key=value. Edit and save; the app rereads it.
+#
+# Default: Ollama on this computer. Install from https://ollama.com, then in PowerShell:
+#   ollama pull llama3.2:3b
+# 8 GB laptop? use   ollama pull llama3.2:1b   and change the model line below.
+base_url=http://127.0.0.1:11434
+model=llama3.2:3b
+timeout_seconds=120
+keep_alive=30m

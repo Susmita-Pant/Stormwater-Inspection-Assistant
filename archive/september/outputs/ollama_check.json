@@ -1,0 +1,45 @@
+{
+  "checked_unix": 1795922701.0485625,
+  "config": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "timeout_seconds": "120",
+    "keep_alive": "30m"
+  },
+  "health": {
+    "base_url": "http://127.0.0.1:11434",
+    "model": "llama3.2:3b",
+    "reachable": true,
+    "version": "0.40.19",
+    "model_present": true,
+    "models": [
+      "llama3.2:3b"
+    ],
+    "error": null,
+    "checked_at": "2026-11-29T03:25:01Z"
+  },
+  "code_word": "CHECK-ADD852CF",
+  "reply": {
+    "code": "CHECK-ADD852CF"
+  },
+  "call": {
+    "purpose": "check",
+    "model": "llama3.2:3b",
+    "ok": true,
+    "seconds": 1.118,
+    "server_model": "llama3.2:3b",
+    "total_duration_ns": 1116155100,
+    "load_duration_ns": 6841900,
+    "prompt_eval_count": 49,
+    "eval_count": 11,
+    "tokens": 60,
+    "raw_response": "{\"code\": \"CHECK-ADD852CF\"}"
+  },
+  "checks": {
+    "code word returned": true,
+    "server named a model": true,
+    "Ollama timing present (total_duration_ns > 0)": true,
+    "Ollama token count present (eval_count > 0)": true
+  },
+  "result": "PASS"
+}

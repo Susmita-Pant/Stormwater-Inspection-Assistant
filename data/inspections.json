@@ -1,0 +1,9 @@
+[
+  {
+    "site_id": "S02",
+    "status": "COMPLETED",
+    "completed_at": "2026-11-20T17:00:00+00:00",
+    "inspector": "Synthetic inspector S02",
+    "source": "synthetic teaching record"
+  }
+]

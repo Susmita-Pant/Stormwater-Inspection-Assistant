@@ -1,0 +1,1071 @@
+[
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S01",
+    "site_name": "Comanche Rd NE bridge at I-25",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S01",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "ABQ",
+      "station_name": "ALBUQUERQUE INTL",
+      "station_lat": 35.0419,
+      "station_lon": -106.6155,
+      "site_lat": 35.1174,
+      "site_lon": -106.6024,
+      "distance_km": 8.479,
+      "representative_approved_by": "",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-02T00:00:00+00:00",
+      "issues": [
+        "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+        "Station representativeness not approved",
+        "Trace amounts could change threshold crossing; confirm gauge"
+      ],
+      "events": [
+        {
+          "event_id": "S01@2026-09-29T10:00:00+00:00",
+          "detected_at": "2026-09-29T10:00:00+00:00",
+          "trigger_earliest": "2026-09-29T09:00:00+00:00",
+          "rain_24h_in": "0.28",
+          "due_utc": "2026-09-30T09:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-10-02T16:00:00+00:00",
+        "state": "UPCOMING",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      },
+      {
+        "kind": "storm",
+        "event_id": "S01@2026-09-29T10:00:00+00:00",
+        "detected_at": "2026-09-29T10:00:00+00:00",
+        "trigger_earliest": "2026-09-29T09:00:00+00:00",
+        "rain_24h_in": "0.28",
+        "due_utc": "2026-09-30T09:00:00+00:00",
+        "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67",
+        "state": "OVERDUE",
+        "completed_at": null
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S01 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S01 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S01 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [
+      {
+        "id": "D01",
+        "note": "Silt fence collapsed; replacement needed.",
+        "discovered_at": "2026-09-27T18:00:00+00:00",
+        "status": "DRAFT",
+        "immediate_action": "Inspector/operator must assess and take appropriate immediate steps.",
+        "completion_due": "2026-10-04T18:00:00+00:00",
+        "record_due": "2026-09-28T18:00:00+00:00",
+        "citation": "EPA CGP 5.2.1b-c",
+        "record_citation": "EPA CGP 5.4.1a"
+      }
+    ],
+    "escalations": [
+      "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+      "Station representativeness not approved",
+      "Trace amounts could change threshold crossing; confirm gauge"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Station representativeness not approved"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Trace amounts could change threshold crossing; confirm gauge"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Storm inspection overdue: 2026-09-30T09:00:00+00:00"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Corrective action D01 has an elapsed record or completion deadline; verify status"
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "prepare_visit",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "PENDING_APPROVAL",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S02",
+    "site_name": "SANTA FE CO. MUNI | simulated works",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S02",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "SAF",
+      "station_name": "SANTA FE CO. MUNI",
+      "station_lat": 35.6171,
+      "station_lon": -106.0894,
+      "site_lat": 35.6171,
+      "site_lon": -106.0894,
+      "distance_km": 0.0,
+      "representative_approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-02T00:00:00+00:00",
+      "issues": [
+        "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+      ],
+      "events": [
+        {
+          "event_id": "S02@2026-09-29T03:00:00+00:00",
+          "detected_at": "2026-09-29T03:00:00+00:00",
+          "trigger_earliest": "2026-09-29T02:00:00+00:00",
+          "rain_24h_in": "0.26",
+          "due_utc": "2026-09-30T02:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-10-02T16:00:00+00:00",
+        "state": "UPCOMING",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S02 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S02 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S02 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [
+      {
+        "id": "D02",
+        "note": "Remove debris at inlet protection.",
+        "discovered_at": "2026-09-28T18:00:00+00:00",
+        "status": "DRAFT",
+        "immediate_action": "Inspector/operator must assess and take appropriate immediate steps.",
+        "completion_due": "2026-09-29T23:00:00+00:00",
+        "record_due": null,
+        "citation": "EPA CGP 2.1.4b"
+      }
+    ],
+    "escalations": [
+      "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Corrective action D02 has an elapsed record or completion deadline; verify status"
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "prepare_visit",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "PENDING_APPROVAL",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S03",
+    "site_name": "ROSWELL/INDUSTRIAL | simulated works",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S03",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "ROW",
+      "station_name": "ROSWELL/INDUSTRIAL",
+      "station_lat": 33.3,
+      "station_lon": -104.53,
+      "site_lat": 33.3,
+      "site_lon": -104.53,
+      "distance_km": 0.0,
+      "representative_approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-01T14:00:00+00:00",
+      "issues": [
+        "Missing hourly rain interval ending 2026-09-25T21:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-29T13:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-30T20:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T15:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T16:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T17:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T18:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T19:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T20:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T21:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T22:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T23:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-02T00:00:00+00:00",
+        "Rain observations stale or absent",
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+      ],
+      "events": [
+        {
+          "event_id": "S03@2026-09-30T13:00:00+00:00",
+          "detected_at": "2026-09-30T13:00:00+00:00",
+          "trigger_earliest": "2026-09-30T12:00:00+00:00",
+          "rain_24h_in": "0.65",
+          "due_utc": "2026-10-01T12:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-10-02T16:00:00+00:00",
+        "state": "UPCOMING",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      },
+      {
+        "kind": "storm",
+        "event_id": "S03@2026-09-30T13:00:00+00:00",
+        "detected_at": "2026-09-30T13:00:00+00:00",
+        "trigger_earliest": "2026-09-30T12:00:00+00:00",
+        "rain_24h_in": "0.65",
+        "due_utc": "2026-10-01T12:00:00+00:00",
+        "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67",
+        "state": "OVERDUE",
+        "completed_at": null
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S03 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S03 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S03 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [
+      {
+        "id": "D03",
+        "note": "Possible muddy discharge beyond site boundary. Inspector assessment required.",
+        "discovered_at": "2026-09-28T18:00:00+00:00",
+        "status": "ESCALATE",
+        "immediate_action": "Inspector/operator must assess and take appropriate immediate steps.",
+        "completion_due": null,
+        "record_due": null,
+        "citation": null,
+        "reason": "Possible discharge, unsupported condition, or unconfirmed classification; contact inspector now."
+      }
+    ],
+    "escalations": [
+      "Missing hourly rain interval ending 2026-09-25T21:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-29T13:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-30T20:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T15:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T16:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T17:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T18:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T19:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T20:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T21:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T22:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T23:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-02T00:00:00+00:00",
+      "Rain observations stale or absent",
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+      "Deficiency needs inspector assessment"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-25T21:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-29T13:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-30T20:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T15:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T16:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T17:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T18:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T19:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T20:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T21:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T22:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T23:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-02T00:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain observations stale or absent"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Deficiency needs inspector assessment"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Storm inspection overdue: 2026-10-01T12:00:00+00:00"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Possible discharge, unsupported condition, or unconfirmed classification; contact inspector now."
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "review_discharge",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "HUMAN_ONLY",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S04",
+    "site_name": "FARMINGTON REGIONAL | simulated works",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S04",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "FMN",
+      "station_name": "FARMINGTON REGIONAL",
+      "station_lat": 36.7436,
+      "station_lon": -108.2292,
+      "site_lat": 36.7436,
+      "site_lon": -108.2292,
+      "distance_km": 0.0,
+      "representative_approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-02T00:00:00+00:00",
+      "issues": [
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+        "Trace amounts could change threshold crossing; confirm gauge"
+      ],
+      "events": [
+        {
+          "event_id": "S04@2026-09-28T18:00:00+00:00",
+          "detected_at": "2026-09-28T18:00:00+00:00",
+          "trigger_earliest": "2026-09-28T17:00:00+00:00",
+          "rain_24h_in": "0.28",
+          "due_utc": "2026-09-29T17:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        },
+        {
+          "event_id": "S04@2026-09-30T11:00:00+00:00",
+          "detected_at": "2026-09-30T11:00:00+00:00",
+          "trigger_earliest": "2026-09-30T10:00:00+00:00",
+          "rain_24h_in": "0.26",
+          "due_utc": "2026-10-01T10:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-10-02T16:00:00+00:00",
+        "state": "UPCOMING",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      },
+      {
+        "kind": "storm",
+        "event_id": "S04@2026-09-28T18:00:00+00:00",
+        "detected_at": "2026-09-28T18:00:00+00:00",
+        "trigger_earliest": "2026-09-28T17:00:00+00:00",
+        "rain_24h_in": "0.28",
+        "due_utc": "2026-09-29T17:00:00+00:00",
+        "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67",
+        "state": "OVERDUE",
+        "completed_at": null
+      },
+      {
+        "kind": "storm",
+        "event_id": "S04@2026-09-30T11:00:00+00:00",
+        "detected_at": "2026-09-30T11:00:00+00:00",
+        "trigger_earliest": "2026-09-30T10:00:00+00:00",
+        "rain_24h_in": "0.26",
+        "due_utc": "2026-10-01T10:00:00+00:00",
+        "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67",
+        "state": "OVERDUE",
+        "completed_at": null
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S04 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S04 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S04 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [],
+    "escalations": [
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+      "Trace amounts could change threshold crossing; confirm gauge"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Trace amounts could change threshold crossing; confirm gauge"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Storm inspection overdue: 2026-09-29T17:00:00+00:00"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Storm inspection overdue: 2026-10-01T10:00:00+00:00"
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "prepare_visit",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "PENDING_APPROVAL",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S05",
+    "site_name": "GALLUP MUNI/CLARKE | simulated works",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S05",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "GUP",
+      "station_name": "GALLUP MUNI/CLARKE",
+      "station_lat": 35.5111,
+      "station_lon": -108.7893,
+      "site_lat": 35.5111,
+      "site_lon": -108.7893,
+      "distance_km": 0.0,
+      "representative_approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-02T00:00:00+00:00",
+      "issues": [
+        "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+        "Trace amounts could change threshold crossing; confirm gauge"
+      ],
+      "events": [
+        {
+          "event_id": "S05@2026-09-29T01:00:00+00:00",
+          "detected_at": "2026-09-29T01:00:00+00:00",
+          "trigger_earliest": "2026-09-29T00:00:00+00:00",
+          "rain_24h_in": "0.26",
+          "due_utc": "2026-09-30T00:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-09-25T16:00:00+00:00",
+        "state": "OVERDUE",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S05 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S05 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S05 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [],
+    "escalations": [
+      "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+      "Trace amounts could change threshold crossing; confirm gauge"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Trace amounts could change threshold crossing; confirm gauge"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Routine inspection overdue: 2026-09-25T16:00:00+00:00"
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "prepare_visit",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "PENDING_APPROVAL",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  },
+  {
+    "schema_version": "1.0",
+    "run_id": "3355b911b85c4eb092ca1fb68ddf31b7",
+    "site_id": "S06",
+    "site_name": "TUCUMCARI MUNICIPAL | simulated works",
+    "status": "ESCALATE",
+    "inspection_status": "NOT_COMPLETED",
+    "inspector_of_record": "Fictional inspector S06",
+    "mode": "fixture",
+    "as_of": "2026-10-02T00:00:00+00:00",
+    "rain_evidence": {
+      "station_id": "TCC",
+      "station_name": "TUCUMCARI MUNICIPAL",
+      "station_lat": 35.1828,
+      "station_lon": -103.6032,
+      "site_lat": 35.1828,
+      "site_lon": -103.6032,
+      "distance_km": 0.0,
+      "representative_approved_by": "Classroom assumption: simulated works placed at the station point (not a human approval)",
+      "source": "IEM NM_ASOS processed hourly precipitation",
+      "window_start": "2026-09-26T00:00:00+00:00",
+      "as_of": "2026-10-02T00:00:00+00:00",
+      "trigger_rule": "EPA CGP 4.2.2a; 4.2.3a",
+      "last_observation": "2026-10-02T00:00:00+00:00",
+      "issues": [
+        "Missing hourly rain interval ending 2026-09-25T16:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-25T17:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-25T18:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-26T00:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-26T01:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-26T03:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-27T04:00:00+00:00",
+        "Missing hourly rain interval ending 2026-09-27T05:00:00+00:00",
+        "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+        "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+        "Trace amounts could change threshold crossing; confirm gauge"
+      ],
+      "events": [
+        {
+          "event_id": "S06@2026-09-30T01:00:00+00:00",
+          "detected_at": "2026-09-30T01:00:00+00:00",
+          "trigger_earliest": "2026-09-30T00:00:00+00:00",
+          "rain_24h_in": "0.87",
+          "due_utc": "2026-10-01T00:00:00+00:00",
+          "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67"
+        }
+      ],
+      "status": "ESCALATE"
+    },
+    "due_list": [
+      {
+        "kind": "routine",
+        "due_utc": "2026-10-02T16:00:00+00:00",
+        "state": "UPCOMING",
+        "basis": "Conservative same-time calendar interval; EPA CGP 4.2.1/4.2.2"
+      },
+      {
+        "kind": "storm",
+        "event_id": "S06@2026-09-30T01:00:00+00:00",
+        "detected_at": "2026-09-30T01:00:00+00:00",
+        "trigger_earliest": "2026-09-30T00:00:00+00:00",
+        "rain_24h_in": "0.87",
+        "due_utc": "2026-10-01T00:00:00+00:00",
+        "deadline_basis": "Conservative start of crossing hour; CGP 4.2.2a and footnote 67",
+        "state": "OVERDUE",
+        "completed_at": null
+      }
+    ],
+    "checklist": [
+      {
+        "control": "silt_fence",
+        "task": "Check fence condition and record observed defects.",
+        "quote": "Inspect perimeter silt fence for tears, undermining and sediment buildup.",
+        "citation": "S06 SWPPP 3.1",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "inlet_protection",
+        "task": "Check inlet protection and document blockage or bypass.",
+        "quote": "Inspect inlet protection for damage, blockage and bypass flow.",
+        "citation": "S06 SWPPP 3.2",
+        "version": "teaching-v1"
+      },
+      {
+        "control": "stabilized_exit",
+        "task": "Check the exit and document visible sediment tracking.",
+        "quote": "Inspect the stabilized exit for sediment tracking onto adjacent pavement.",
+        "citation": "S06 SWPPP 3.3",
+        "version": "teaching-v1"
+      }
+    ],
+    "corrective_actions": [],
+    "escalations": [
+      "Missing hourly rain interval ending 2026-09-25T16:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-25T17:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-25T18:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-26T00:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-26T01:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-26T03:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-27T04:00:00+00:00",
+      "Missing hourly rain interval ending 2026-09-27T05:00:00+00:00",
+      "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00",
+      "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a",
+      "Trace amounts could change threshold crossing; confirm gauge"
+    ],
+    "field_observations": null,
+    "inspection_started_at": null,
+    "inspection_finished_at": null,
+    "signature": null,
+    "limitations": [
+      "Preparation draft only. Inspector must enter observations and certify in the external form.",
+      "Baseline Part 4.2 only; snowmelt, dewatering and special/reduced schedules need domain review.",
+      "Consecutive wet dates with a qualifying or uncertain storm require review; hourly crossings use conservative earliest-hour deadlines."
+    ],
+    "tool_trace": [
+      "check_rain",
+      "list_due",
+      "retrieve_swppp",
+      "compute_actions",
+      "draft_report"
+    ],
+    "attention": {
+      "level": "URGENT",
+      "items": [
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-25T16:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-25T17:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-25T18:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-26T00:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-26T01:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-26T03:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-27T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-09-27T05:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Missing hourly rain interval ending 2026-10-01T04:00:00+00:00"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Rain on consecutive local dates: multi-day storm review required under CGP 4.2.2a"
+        },
+        {
+          "level": "REVIEW",
+          "kind": "engineering",
+          "reason": "Trace amounts could change threshold crossing; confirm gauge"
+        },
+        {
+          "level": "URGENT",
+          "kind": "engineering",
+          "reason": "Storm inspection overdue: 2026-10-01T00:00:00+00:00"
+        }
+      ],
+      "engineering_review": true,
+      "technical_review": false,
+      "routine_action": false
+    },
+    "decision": {
+      "action": "prepare_visit",
+      "score": 0.3333333333333333,
+      "checks": [
+        false,
+        true,
+        false
+      ],
+      "gate": "PENDING_APPROVAL",
+      "required_review": true,
+      "policy_version": "2.2"
+    }
+  }
+]

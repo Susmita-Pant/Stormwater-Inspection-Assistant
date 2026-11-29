@@ -1,0 +1,41 @@
+{
+  "_note": "SYNTHETIC. Fictional agent, fictional team. What Labs 10 and 11 would have logged over three months.",
+  "period": "2026-08 to 2026-10",
+  "months": [
+    {
+      "month": "2026-08",
+      "queries": 138,
+      "median_latency_s": 10.4,
+      "tool_errors": 5,
+      "escalations": 21,
+      "oversight_minutes_total": 247,
+      "energy_kwh_estimate": 0.026
+    },
+    {
+      "month": "2026-09",
+      "queries": 143,
+      "median_latency_s": 9.9,
+      "tool_errors": 5,
+      "escalations": 26,
+      "oversight_minutes_total": 333,
+      "energy_kwh_estimate": 0.026
+    },
+    {
+      "month": "2026-10",
+      "queries": 139,
+      "median_latency_s": 9.2,
+      "tool_errors": 5,
+      "escalations": 24,
+      "oversight_minutes_total": 301,
+      "energy_kwh_estimate": 0.023
+    }
+  ],
+  "summary": {
+    "queries_per_month": 140,
+    "median_latency_s": 9.8,
+    "tool_error_rate": 0.036,
+    "escalation_rate": 0.169,
+    "oversight_minutes_per_escalation": 12.4,
+    "energy_kwh_per_query": 0.00018
+  }
+}

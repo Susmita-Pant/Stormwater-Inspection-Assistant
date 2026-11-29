@@ -1,0 +1,32 @@
+[
+  {
+    "id": "D01",
+    "site_id": "S01",
+    "discovered_at": "2026-11-22T18:00:00+00:00",
+    "kind": "major_corrective",
+    "domain_confirmed": true,
+    "possible_discharge": false,
+    "note": "Silt fence collapsed; replacement needed.",
+    "source": "synthetic teaching record; not actual site finding"
+  },
+  {
+    "id": "D02",
+    "site_id": "S02",
+    "discovered_at": "2026-11-22T18:00:00+00:00",
+    "kind": "routine",
+    "domain_confirmed": true,
+    "possible_discharge": false,
+    "note": "Remove debris at inlet protection.",
+    "source": "synthetic teaching record; not actual site finding"
+  },
+  {
+    "id": "D03",
+    "site_id": "S03",
+    "discovered_at": "2026-11-22T18:00:00+00:00",
+    "kind": "minor_corrective",
+    "domain_confirmed": false,
+    "possible_discharge": true,
+    "note": "Possible muddy discharge beyond site boundary. Inspector assessment required.",
+    "source": "synthetic teaching record; not actual site finding"
+  }
+]
