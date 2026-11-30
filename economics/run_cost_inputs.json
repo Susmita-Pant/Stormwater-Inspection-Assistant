@@ -1,0 +1,39 @@
+{
+  "_note": "Extra inputs for the cost-to-run (TCO) model. Shared inputs such as labor rate, volume and review minutes come from roi_inputs.json. Provenance is measured, owned or assumed, as in Lab 13.",
+  "rated_power_w": {
+    "value": 65.0,
+    "unit": "W",
+    "provenance": "owned",
+    "source": "Laptop charger rating used by agent.energy_metrics; not a metered draw"
+  },
+  "fallback_seconds_per_assessment": {
+    "value": 8.0,
+    "unit": "seconds/assessment",
+    "provenance": "assumed",
+    "source": "Used only when no live Ollama runs exist in outputs/practice; otherwise the median measured runtime is used"
+  },
+  "inspectors_using_app": {
+    "value": 2,
+    "unit": "people",
+    "provenance": "assumed",
+    "source": "Scenario: two inspectors share the six-location workload"
+  },
+  "training_hours_per_user": {
+    "value": 4.0,
+    "unit": "hours/person",
+    "provenance": "assumed",
+    "source": "Half-day onboarding on workflow, review gates and report export; measure in pilot"
+  },
+  "software_license_usd_per_year": {
+    "value": 0.0,
+    "unit": "USD/year",
+    "provenance": "owned",
+    "source": "Streamlit (Apache 2.0), Ollama (MIT) and Llama 3.2 community license carry no fee; confirm license terms with the organization"
+  },
+  "weather_data_usd_per_year": {
+    "value": 0.0,
+    "unit": "USD/year",
+    "provenance": "owned",
+    "source": "Iowa Environmental Mesonet rainfall data is free and public"
+  }
+}
