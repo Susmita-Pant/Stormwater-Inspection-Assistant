@@ -1,23 +1,27 @@
 STORMWATER INSPECTION ASSISTANT
 ==============================
-Quick start for a first-time user | Windows
+Quick start for first-time users | Windows and macOS
 
 Use this application to identify inspections that are due, record site
 conditions, review corrective actions and prepare an inspection report.
-No programming experience is required. Allow internet access for the
-first-time software downloads.
+No programming experience is required. Internet access is needed for the
+first-time software and model downloads.
 
-1. DOWNLOAD THE APPLICATION
---------------------------
+1. DOWNLOAD THE APPLICATION (EVERYONE)
+--------------------------------------
 1) Open the GitHub repository link shared with you. Sign in and accept
    the invitation if the repository is private.
 2) Click the green Code button, then Download ZIP.
-3) Open Downloads, right-click the ZIP and choose Extract All.
+3) In Downloads, extract the ZIP:
+   Windows: right-click the ZIP and choose Extract All.
+   Mac: double-click the ZIP to extract it.
 4) Open the extracted folder containing app.py and requirements.txt.
-   Keep all files and subfolders together. You do not need GitHub Desktop.
+   Keep all project files and subfolders together.
+   You do not need GitHub Desktop.
+5) Follow ONLY the instructions for your operating system below.
 
-2. INSTALL THE SOFTWARE (FIRST TIME ONLY)
----------------------------------------
+2A. WINDOWS: INSTALL AND OPEN THE APPLICATION
+----------------------------------------------
 Install Python 3.11 if it is not already installed:
 https://www.python.org/downloads/release/python-3119/
 Choose the Windows installer (64-bit) for a typical Windows PC.
@@ -26,11 +30,11 @@ Select Add Python to PATH during setup.
 For AI-assisted recommendations, also install Ollama:
 https://ollama.com/download/windows
 Open Ollama after installation. If you only want to try the application
-without AI, you may skip Ollama and select Fixture replay in the app.
+without running the model, skip Ollama and select Fixture replay in the app.
 
 In File Explorer, open the folder containing app.py. Click the address
-bar at the top, type powershell and press Enter. A terminal opens in
-that folder. Copy and run these commands ONE AT A TIME:
+bar at the top, type powershell and press Enter. Copy and run these
+commands ONE AT A TIME:
 
   py -3.11 --version
   py -3.11 -m venv "$HOME\sw_env"
@@ -40,104 +44,104 @@ that folder. Copy and run these commands ONE AT A TIME:
 The short environment path avoids Windows filename-length problems.
 If you already have a working sw_env, skip creating it again.
 
-For live AI, download the model once:
+For live AI assistance, download the model once (skip in fixture mode):
 
   ollama pull llama3.2:3b
 
-3. OPEN THE APPLICATION
------------------------
-From the same PowerShell window, run:
+Launch the application from the same PowerShell window:
+
+  & $py -m streamlit run app.py
+
+To open the app again later, open PowerShell in the project folder and run:
 
   $py = "$HOME\sw_env\Scripts\python.exe"
   & $py -m streamlit run app.py
 
-Your browser should open automatically. If it does not, open:
+3A. macOS (MACBOOK): INSTALL AND OPEN THE APPLICATION
+----------------------------------------------------
+Install Python 3.11 if it is not already installed:
+https://www.python.org/downloads/release/python-3119/
+Choose the macOS 64-bit universal2 installer (.pkg). It supports both
+Apple Silicon and Intel Macs. Open the installer and follow its prompts.
+
+For AI-assisted recommendations, also install Ollama:
+https://ollama.com/download/mac
+Follow the installer instructions, then open Ollama from Applications.
+Allow it to install the command-line tool if prompted. The current Ollama
+macOS download requires macOS 14 Sonoma or later. If Ollama is unavailable,
+you may try the application using Fixture replay instead.
+
+Open Terminal: press Command + Space, type Terminal and press Return.
+Type cd followed by a space. Drag the extracted folder containing app.py
+from Finder into the Terminal window, then press Return. This enters the
+correct project folder without having to type its full path.
+
+Run the following commands ONE AT A TIME:
+
+  ls
+  python3.11 --version
+  python3.11 -m venv "$HOME/sw_env"
+  "$HOME/sw_env/bin/python" -m pip install -r requirements.txt
+
+The ls command should list app.py and requirements.txt. If not, navigate
+to the correct folder before continuing. If you already have a working
+sw_env created using Python 3.11, skip creating it again.
+
+For live AI assistance, download the model once (skip in fixture mode):
+
+  ollama pull llama3.2:3b
+
+Launch the application from the same Terminal window:
+
+  "$HOME/sw_env/bin/python" -m streamlit run app.py
+
+To open the app again later, open Terminal in the project folder and run:
+
+  "$HOME/sw_env/bin/python" -m streamlit run app.py
+
+Mac compatibility: these commands are adapted for macOS. The complete
+application has not yet been independently tested on a MacBook.
+
+4. USE THE APPLICATION (EVERYONE)
+---------------------------------
+Your browser should open automatically. If not, go to:
 http://localhost:8501
+Keep the Terminal or PowerShell window open while using the application.
+For live AI, keep Ollama running and select the Ollama mode in the app.
+For a first offline demonstration, keep live weather retrieval OFF.
 
-Keep PowerShell open while using the application. You can minimize it.
-The next time you use the app, just repeat the two launch commands above
-from the project folder. No need to install everything again.
+Start with Dashboard to view the historical six-site rainfall assessment.
+Then open Inspection, select Albuquerque and the damaged-silt-fence
+practice scenario after a field visit. Generate the practice case, save
+the field data, confirm station suitability for the simulation only, and
+run the agent. Review the draft, corrective actions and applicable
+deadlines in Review & Reports. Human approval does not certify an
+inspection. See README.md for operating details.
 
-4. FIND YOUR WAY AROUND
-----------------------
-Dashboard         See inspection deadlines and issues needing attention.
-Inspection        Choose a site and record field observations.
-Review & reports  Review findings, confirm actions and download a report.
-System admin      Technical checks, audit logs and management analysis.
+To stop the app, return to Terminal or PowerShell and press Ctrl+C.
 
-The dashboard contains six simulated construction sites: Albuquerque,
-Santa Fe, Roswell, Farmington, Gallup and Tucumcari. Rainfall observations
-are real; site records, field observations and sample SWPPPs are simulated.
-The dashboard covers Nov 16-22, 2026, assessed on Nov 23 (MST). It is a
-historical snapshot, not a live view of today's weather.
+5. OPTIONAL CHECKS FOR EVALUATORS
+--------------------------------
+Run these commands from the project folder. For the Ollama check, the
+model must be installed and the Ollama application must be running.
 
-5. TRY YOUR FIRST INSPECTION
----------------------------
-Use the ready-made example before entering your own data.
-
-1) In the sidebar, select Ollama (local model) under Draft with.
-   If Ollama is unavailable, select Fixture replay (no model).
-   Keep live IEM weather retrieval OFF for this historical example.
-2) Open Inspection. Select Albuquerque and the Comanche Road NE / I-25
-   worksite. Choose the sample scenario After a field visit - damaged
-   silt fence, then click Generate practice case.
-3) Read the prefilled observations and click Save field data.
-4) Review the suggested weather station, distance and suitability checks.
-   For this practice exercise only, use a simulated station confirmation
-   (e.g., Practice inspector (synthetic confirmation)) if requested.
-5) Click Run agent. Review & reports opens with the findings, inspection
-   deadlines, SWPPP checklist and recommended repair.
-6) Review the proposed repair. Enter the exact inspector name displayed
-   on the form (normally Practice inspector (synthetic)), check the
-   action-plan confirmation box and click Confirm corrective action.
-   This confirms the plan, not the repair's completion.
-7) Under Human review, enter a reviewer name and choose Hold or Approve
-   draft for simulated field-app transfer, as appropriate. Click Record
-   review. Never approve a case with unresolved blocking issues.
-8) Click Export HTML report, then Download the exported report. Open
-   the downloaded HTML file in your browser. Export again after changes.
-
-This individual sample represents a Nov 18 field visit, separate from the
-Nov 23 dashboard snapshot. It does not change the dashboard records.
-To explore other situations, try the before-storm and no-new-storm
-sample scenarios. Use Enter field data to provide your own information.
-
-6. IMPORTANT TO KNOW
---------------------
-The software prepares drafts, not certified inspections. A human must
-review uncertain conditions, assess possible discharges and certify the
-actual inspection. The field-app transfer is simulated. The included
-sample SWPPP is not an approved plan for a real construction project.
-Fixture replay does not run a live AI model. Real-world deployment needs
-validated permit rules, approved plans and operational integration.
-
-7. OPTIONAL TECHNICAL CHECKS (TEAM / EVALUATORS)
----------------------------------------------
-Run these in PowerShell from the project folder, before launching:
-
+Windows (PowerShell):
   $py = "$HOME\sw_env\Scripts\python.exe"
   & $py run_checks.py
   & $py health.py
   & $py check_ollama.py
   & $py replay.py outputs/six_demo
 
-Expected: 98 regression tests, no failures/errors/skips on a fully
-configured machine; health ready; Ollama PASS if installed and running;
-audit chain and file hashes PASS, 24 deterministic results reproduced.
-Record your own results. Regression tests do not prove real-world accuracy.
-The original release build passed 97 tests with one UI test skipped.
-If an audit reports changed inputs, do not bypass it; see RUNBOOK.md.
+macOS (Terminal):
+  "$HOME/sw_env/bin/python" run_checks.py
+  "$HOME/sw_env/bin/python" health.py
+  "$HOME/sw_env/bin/python" check_ollama.py
+  "$HOME/sw_env/bin/python" replay.py outputs/six_demo
 
-Need help?
-- Python not found: install Python 3.11 and reopen PowerShell.
-- Ollama unavailable: open Ollama, download the model and click Recheck
-  Ollama in the app; or use Fixture replay.
-- Browser not opening: visit http://localhost:8501 manually.
-- Port busy: add --server.port 8502 to the launch command and open
-  http://localhost:8502.
-- To stop the app, press Ctrl+C in PowerShell.
+Record the actual results. A skipped check is not a passed check.
+If something fails, keep the error message and refer to RUNBOOK.md.
 
-Further instructions: README.md (user guide), RUNBOOK.md (technical help),
-docs/DEMO_SCRIPT.md (demonstration) and economics/ (business analysis).
-Team members: see the role assignments in README.md. Keep original data
-and audit records intact, and coordinate any code changes before merging.
+The application is a prototype using real historical precipitation and
+synthetic site and inspection records. The dashboard is a historical
+snapshot; the field-app transfer is simulated. Actual inspection and
+certification remain the responsibility of the inspector of record.
