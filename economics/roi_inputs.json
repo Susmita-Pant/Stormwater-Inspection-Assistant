@@ -55,10 +55,10 @@
     "source": "Lab 13 illustrative input; replace with stormwater pilot evidence"
   },
   "workstation_cost": {
-    "value": 3200.0,
+    "value": 0.0,
     "unit": "USD",
     "provenance": "assumed",
-    "source": "Lab 13 illustrative input; replace with stormwater pilot evidence"
+    "source": "Inspectors already own laptops that can run Ollama with llama3.2:3b; no dedicated workstation is purchased (was 3200 Lab 13 illustrative input)"
   },
   "electricity_price": {
     "value": 0.13,

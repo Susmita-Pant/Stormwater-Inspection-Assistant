@@ -81,3 +81,40 @@ def show_admin(st,root,folder):
         p=root/'economics/outputs'/name
         if p.exists(): st.download_button('Download packaged baseline '+name,p.read_bytes(),name,mime)
     st.caption('Packaged files are baseline inputs, not the interactive scenario. To regenerate, replace economics/roi_inputs.json with the downloaded scenario and run python economics/solution/roi_model.py --offline.')
+    show_run_cost(st,root,modified,money)
+
+
+def show_run_cost(st,root,scenario_inputs,money):
+    """Cost to run the app locally (TCO), using the scenario entered above plus run_cost_inputs.json."""
+    from economics import run_cost as rc
+    st.markdown('### Cost to run this app')
+    st.caption('Total cost of ownership for the local deployment (this app on one workstation with Ollama). Uses the scenario above. Every input is labeled measured, owned or assumed; a category is only as strong as its weakest input.')
+    inputs,rt=rc.load_inputs(scenario_inputs,root)
+    V={k:v['value'] for k,v in inputs.items()}
+    res=rc.model(V)
+    with st.container(horizontal=True):
+        st.metric('Cost per assessment',f"${res['per_assessment_year1']:,.2f}",border=True,help='Year 1 operating cost divided by year 1 assessments.')
+        st.metric('Monthly operating cost',money(res['monthly_year1']),border=True)
+        st.metric('Year 1 operating cost',money(res['year1_total']),border=True)
+        st.metric(f"{int(V['years'])}-year total cost",money(res['tco']),border=True,help='One-time costs plus every year of operating cost, undiscounted.')
+    y1=res['rows'][0]
+    rows=[{'Cost category':k,'Year 1 cost':v,'Share of year 1':v/res['year1_total'] if res['year1_total'] else 0,'Weakest input':rc.provenance_of(rc.CATEGORIES[k],inputs)} for k,v in sorted(y1['costs'].items(),key=lambda kv:-kv[1])]
+    st.dataframe(rows,hide_index=True,width='stretch',alt='Year 1 operating cost by category',
+                 column_config={'Year 1 cost':st.column_config.NumberColumn(format='dollar'),'Share of year 1':st.column_config.ProgressColumn(format='percent',min_value=0,max_value=1)})
+    st.bar_chart([{'Category':r['Cost category'],'Year 1 cost (USD)':r['Year 1 cost']} for r in rows if r['Year 1 cost']>0],x='Category',y='Year 1 cost (USD)',horizontal=True,sort='-Year 1 cost (USD)',alt='Bar chart of year 1 operating cost by category')
+    secs=inputs['seconds_per_assessment']
+    st.caption(f"Compute: {secs['value']:.1f} s per assessment ({secs['provenance']}; {secs['source']}) × {V['rated_power_w']:.0f} W = "
+               f"{y1['kwh']:.3f} kWh in year 1, about ${res['compute_per_assessment']:.5f} per assessment.")
+    review=res['review_minutes_per_assessment']
+    if review>=V['manual_minutes_per_query']:
+        st.warning(f"Human review is {review:.1f} min per assessment, which is not less than the {V['manual_minutes_per_query']:.1f} min manual baseline. "
+                   'The app only saves money if measured review time comes in below the manual time; record paired timings above to test this.',title='Review time drives the cost')
+    st.dataframe([{'One-time cost':k,'Amount':v,'Weakest input':rc.provenance_of(rc.ONE_TIME[k],inputs)} for k,v in res['one_time'].items()],hide_index=True,width='stretch',alt='One-time costs',column_config={'Amount':st.column_config.NumberColumn(format='dollar')})
+    st.dataframe([{'Year':r['year'],'Assessments':round(r['assessments']),**{k:round(v,2) for k,v in r['costs'].items()},'Total':round(r['total'],2)} for r in res['rows']],hide_index=True,width='stretch',alt='Operating cost by year and category')
+    with st.expander('Cost-to-run inputs and provenance'):
+        used=sorted({n for names in list(rc.CATEGORIES.values())+list(rc.ONE_TIME.values()) for n in names})
+        st.dataframe([{'Input':n,**inputs[n]} for n in used if n in inputs],hide_index=True,width='stretch',alt='Inputs used by the cost-to-run model')
+        st.caption('Edit economics/run_cost_inputs.json for the extra inputs. The compute time switches to measured automatically once live Ollama runs exist in outputs/practice.')
+    st.download_button('Download cost-to-run table (CSV)',
+                       'year,category,cost_usd\n'+''.join(f"{r['year']},{k},{v:.2f}\n" for r in res['rows'] for k,v in r['costs'].items())+''.join(f"0,{k},{v:.2f}\n" for k,v in res['one_time'].items()),
+                       'run_cost.csv','text/csv')
